@@ -10,7 +10,7 @@ public class Weather {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter City: ");
         String city = sc.nextLine().trim();
-        String apiKey = "ed5c8fa90f38ad7a00b1d15ffdb4d605"; // 🔑 Replace with your key
+        String apiKey = "ed5c8fa90f38ad7a00b1d15ffdb4d605"; 
         String urlStr = "https://api.openweathermap.org/data/2.5/weather?q=" + city + "&appid=" + apiKey + "&units=metric";
 
         try {
